@@ -1,0 +1,10 @@
+# 公開するものだけを数え上げる（モデル・ログ・測定の途中の出力は入れない）
+/*
+!/.gitignore
+!/README.md
+!/SETUP.md
+!/requirements.lock.txt
+!/scripts/
+!/results/
+__pycache__/
+.DS_Store

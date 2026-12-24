@@ -1,0 +1,6 @@
+text tokens 270502
+  100000 OK  prompt=100107 13.6s 合言葉=正解 ['みかん270']
+  130000 OK  prompt=130107 22.1s 合言葉=不正解 ['']
+  131500 NG  HTTP 400 {"error":{"message":"Input length (131609) exceeds model's maximum context length (131072).","type":"BadRequestError","param":null,"code":400}}
+text tokens 270502
+  130000 OK  prompt=130107 19.8s 合言葉=正解 ['みかん351']

@@ -1,0 +1,27 @@
+{
+ "users_per_url": 10,
+ "urls": 2,
+ "seconds": 25,
+ "prompt_chars": 0,
+ "out_tps": [
+  919.7,
+  872.9
+ ],
+ "in_tps": [
+  180.0,
+  180.0
+ ],
+ "requests": [
+  40,
+  40
+ ],
+ "errors": [
+  0,
+  0
+ ],
+ "temp_max": {
+  "0": 56.0,
+  "1": 78.0
+ },
+ "msg": []
+}
